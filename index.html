@@ -1,115 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Добавление стилей шрифта-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-
-    <title>Lutes portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Эдвард Валиев · Discord-боты</title>
+<meta name="description" content="Эдвард Валиев из Ташкента: Discord-боты и модули для Red-DiscordBot.">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--dim:#8b949e;--blue:#58a6ff;--green:#3fb950}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header.wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;padding-bottom:24px}
+.mono{font-family:Consolas,"DejaVu Sans Mono",monospace;color:var(--blue)}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+nav a{margin-right:20px;color:var(--dim)}
+.hero{display:flex;align-items:center;gap:40px;padding:64px 0}
+.hero img{width:200px;height:200px;border-radius:50%;border:1px solid var(--line)}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.15;margin:8px 0 12px}
+h2{font-size:24px;margin-bottom:20px}
+.dim{color:var(--dim)}
+.btn{display:inline-block;margin-top:24px;padding:10px 22px;border-radius:8px;background:#238636;color:#fff;font-weight:600}
+section{padding:40px 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card:hover{border-color:var(--blue)}
+.card h3{margin-bottom:8px;font-size:18px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:20px;padding:6px 16px;background:var(--card)}
+footer{padding:32px 0;color:var(--dim);border-top:1px solid var(--line);font-size:14px}
+@media(max-width:640px){.hero{flex-direction:column-reverse;text-align:center;padding:32px 0}.hero img{width:150px;height:150px}}
+</style>
 </head>
-
 <body>
-    <!--Разметка шапки сайта-->
-    <header>
-        <nav>
-            <a>
-                <img src="img/Dribble.svg" width="16" height="16" alt="">
-            </a>
-            <a href="index.html" class="logo">Lutes</a>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="works.html">Works</a></li>
-                <li><a href="about-me.html">About-me</a></li>
-                <li><a href="contact.html">Contacts</a></li>
-            </ul>
-            <select name="select">
-                <option value='en'>En</option>
-                <option value='ru'>Ru</option> 
-            </select>
+<header class="wrap">
+  <span class="mono">&gt; lutes-lab_</span>
+  <nav><a href="#projects">Проекты</a><a href="#tools">Инструменты</a><a href="#contacts">Контакты</a></nav>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <p class="mono">Привет, я</p>
+      <h1>Эдвард Валиев</h1>
+      <p class="dim">Делаю Discord-боты и модули для Red-DiscordBot.<br>Живу в Ташкенте.</p>
+      <a class="btn" href="#projects">Смотреть проекты</a>
+    </div>
+    <img src="https://github.com/lutes-lab.png?size=400" alt="Эдвард Валиев" onerror="this.remove()">
+  </div>
 
-        </nav>
-    </header>
-    <!--Разметка главного контента-->
-    <main>
+  <section id="projects">
+    <h2>Проекты</h2>
+    <div class="grid">
+      <article class="card"><h3>📰 GamesNews</h3><p class="dim">Сам собирает игровые новости и раздачи из русскоязычных источников и убирает повторы.</p></article>
+      <article class="card"><h3>🏚️ Бункер</h3><p class="dim">Игра про выживание прямо в Discord: карточки персонажей, раунды и голосование.</p></article>
+      <article class="card"><h3>🕵️ Мафия</h3><p class="dim">Классическая игра с ролями, ночными ходами и дневным голосованием на кнопках.</p></article>
+      <article class="card"><h3>🎮 LFG</h3><p class="dim">Помогает найти тиммейтов: в заявке игра, ранг и цель.</p></article>
+      <article class="card"><h3>🛡️ Shield</h3><p class="dim">Защита сервера от рейдов и подозрительных новых аккаунтов.</p></article>
+      <article class="card"><h3>📣 Announcer</h3><p class="dim">Объявления, которые публикуются после согласования.</p></article>
+    </div>
+  </section>
 
-        <section>
-            <h1>Elias is a web designer and front-end developer</h1>
-            <h2>He crafts responsive websites where technologies meet creativity</h2>
-            <a href="contact.html">Contact me!! </a>
+  <section id="tools">
+    <h2>Инструменты</h2>
+    <ul class="tags"><li>Python</li><li>Red-DiscordBot</li><li>Docker</li><li>Ubuntu</li><li>Git</li></ul>
+  </section>
 
-        </section>
-
-
-        <section>
-            <h1>With great power comes great electricity bill</h1>
-            <h2>- Dr. Who</h2>
-        </section>
-
-        <section>
-            <h2>#projects</h2>
-        </section>
-        <section>
-
-            <h2>#skills</h2>
-            <ul>
-                <li>Languages</li>
-                <li>Databases</li>
-                <li>Tools</li>
-                <li>Other</li>
-                <li>Frameworks</li>
-            </ul>
-        </section>
-        <section>
-            <h2>#about-me</h2>
-            <p>Hello, i’m Elias!
-
-                I’m a self-taught front-end developer based in Kyiv, Ukraine. I can develop responsive websites from
-                scratch
-                and raise them into modern user-friendly web experiences.
-
-                Transforming my creativity and knowledge into a websites has been my passion for over a year. I have
-                been
-                helping various clients to establish their presence online. I always strive to learn about the newest
-                technologies and frameworks.</p>
-            <a href="about-me.html">Read more → </a>
-        </section>
-        <section>
-            <h2>#contacts</h2>
-            <p>I’m interested in freelance opportunities. However, if you have other request or question, don’t
-                hesitate to contact me</p>
-        </section>
-        <section>
-            <h2>Message me here</h2>
-            <ul>
-                <li>!Elias#3519</li>
-                <li>elias@elias.me</li>
-            </ul>
-        </section>
-    </main>
-    footer
-    <footer>
-        <section>
-            <h2>Lutes</h2>
-            <h2>elias@elias.ml</h2>
-            <p>Web designer and front-end developer based in Ukraine</p>
-        </section>
-        <section>
-            <h2>Media</h2>
-            <ul>
-                <li><a href="#">GitHub</a> </li>
-                <li><a href="#">Figma</a></li>
-                <li><a href="#">Discord</a></li>
-            </ul>
-        </section>
-        <p>© 2025 Lutes. All rights reserved</p>
-
-    </footer>
-
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <p>Код и новые проекты: <a href="https://github.com/lutes-lab">github.com/lutes-lab</a></p>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Эдвард Валиев</div></footer>
 </body>
-
 </html>
